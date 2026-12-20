@@ -6,3 +6,4 @@ Bu günlükte C++ öğrenirken karşılaştığım yeni konuları ve yaptığım
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | C++ do-while Döngüsü | [donguler/do-while.md](donguler/do-while.md) |
